@@ -1,1 +1,0 @@
-Scripting is currently not implemented but this wiki page will be updated when it's available!
